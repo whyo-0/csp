@@ -80,22 +80,22 @@ document.getElementById("path-form").addEventListener("submit", function (event)
 
   // This conditional picks a different suggestion for each goal.
   if (goal === "hardware") {
-    nextStep = "Sketch a simple circuit, then look up what each part does.";
+    nextStep = "Try sketching a simple circuit and looking up what each part does.";
   } else if (goal === "software") {
-    nextStep = "Pick one small idea, build a first version, and ask someone to try it.";
+    nextStep = "Pick one small idea, build a rough first version, and ask someone to try it.";
   } else {
-    nextStep = "Write down one class topic to review and one question to ask a teacher.";
+    nextStep = "Write down one class topic you want to review and ask a teacher about it.";
   }
 
   const focusTips = {
-    research: "Study tip: write one question you want your research to answer.",
-    projects: "Study tip: keep a short note about what worked and what you changed.",
-    study: "Study tip: explain one idea in your own words, without looking at your notes."
+    research: "Quick tip: write down one question you want your research to answer.",
+    projects: "Quick tip: keep a note of what worked and what you changed.",
+    study: "Quick tip: explain one idea in your own words without looking at your notes."
   };
 
   // Update the page with the recommendation and the matching focus tip.
   // textContent adds plain text instead of treating the result as HTML.
-  document.getElementById("output-title").textContent = "Your next step";
+  document.getElementById("output-title").textContent = "Try this next";
   document.getElementById("output-text").textContent = nextStep;
   document.getElementById("focus-note").textContent = focusTips[focus];
 });
