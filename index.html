@@ -5,6 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="A high-school junior's page about school, friends, coding, and a possible future in electrical engineering.">
   <title>Personal Circuit — stuff I'm working on</title>
+  <meta property="og:title" content="Personal Circuit — stuff I'm working on">
+  <meta property="og:description" content="A high-school junior's page about school, friends, coding, and electrical engineering.">
+  <meta property="og:url" content="https://whyo-0.github.io/csp/">
+  <meta property="og:type" content="website">
   <link rel="stylesheet" href="styles.css">
   <!-- "defer" waits until the page is read before running the JavaScript. -->
   <script src="script.js" defer></script>
@@ -33,27 +37,13 @@
             <p class="body-copy">Here’s a little look at what I’m up to, the people I hang out with, and what I might want to do later.</p>
             <button class="text-link" type="button" data-go="1">See what I’m up to <span aria-hidden="true">↗</span></button>
           </div>
-          <!-- This simple SVG draws the circuit without needing another image file. -->
-          <div class="circuit-card" aria-label="A simple circuit illustration">
-            <div class="circuit-label">FIELD NOTE 01 / PERSONAL CIRCUIT</div>
-            <svg class="circuit-art" viewBox="0 0 520 300" role="img" aria-labelledby="circuit-title">
-              <title id="circuit-title">A circuit connecting curiosity, learning, and future goals</title>
-              <g fill="none" stroke="currentColor" stroke-width="2">
-                <path d="M22 74h130l44 46h72l48-46h182"/>
-                <path d="M22 150h164m160 0h152"/>
-                <path d="M22 226h130l44-46h72l48 46h182"/>
-                <path d="M210 120v60m100-60v60"/>
-              </g>
-              <g fill="var(--yellow)" stroke="var(--yellow)">
-                <circle cx="22" cy="74" r="4"/><circle cx="22" cy="150" r="4"/><circle cx="22" cy="226" r="4"/>
-                <circle cx="498" cy="74" r="4"/><circle cx="498" cy="150" r="4"/><circle cx="498" cy="226" r="4"/>
-              </g>
-              <rect x="210" y="106" width="100" height="88" rx="4" fill="var(--green)" stroke="var(--yellow)" stroke-width="2"/>
-              <path d="M260 128v44m-22-22h44" fill="none" stroke="var(--yellow)" stroke-width="3"/>
-              <text x="22" y="48">CURIOSITY</text><text x="22" y="203">PRACTICE</text>
-              <text x="370" y="48">WHAT’S NEXT</text><text x="370" y="203">NEW IDEAS</text>
-            </svg>
-            <div class="circuit-caption"><span>INPUT: QUESTIONS</span><span>OUTPUT: POSSIBILITIES</span></div>
+          <!-- Gavin's photo is the cover image, and the caption names him. -->
+          <div class="cover-photo-card">
+            <img class="cover-photo" src="images/gavin-ice-rink.jpg" alt="Gavin at an outdoor ice rink">
+            <div class="cover-photo-caption">
+              <span>MY FRIEND / ICE RINK</span>
+              <strong>Gavin Wu</strong>
+            </div>
           </div>
         </div>
         <div class="hero-bottom">
