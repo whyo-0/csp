@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A high-school junior's personal circuit: interests, activities, friends, and engineering goals.">
+  <title>Personal Circuit — a junior-year portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="site-shell">
+    <header class="site-header">
+      <a class="wordmark" href="#screen-1" aria-label="Personal Circuit home">PC<span>.</span></a>
+      <p class="header-note">A JUNIOR-YEAR FIELD GUIDE</p>
+      <p class="header-status"><span class="status-dot"></span> IN PROGRESS</p>
+    </header>
+
+    <!-- The five panels are switched by the navigation controls. -->
+    <main>
+      <section class="screen hero-screen is-active" id="screen-1" aria-labelledby="title-1">
+        <div class="screen-topline">
+          <span>PERSONAL CIRCUIT / FIELD NOTES</span>
+          <span>01 — 05</span>
+        </div>
+        <div class="hero-layout">
+          <div class="hero-copy">
+            <p class="eyebrow">MY JUNIOR YEAR</p>
+            <h1 id="title-1">Personal<br>Circuit<span class="accent-mark">.</span></h1>
+            <p class="hero-intro">I’m a high-school junior building toward a future in electrical engineering.</p>
+            <p class="body-copy">This is a snapshot of what I’m learning, who keeps me curious, and where I hope to go next.</p>
+            <button class="text-link" type="button" data-go="1">Explore my circuit <span aria-hidden="true">↗</span></button>
+          </div>
+          <div class="circuit-card" aria-label="A simple circuit illustration">
+            <div class="circuit-label">FIELD NOTE 01 / PERSONAL CIRCUIT</div>
+            <svg class="circuit-art" viewBox="0 0 520 300" role="img" aria-labelledby="circuit-title">
+              <title id="circuit-title">A circuit connecting curiosity, learning, and future goals</title>
+              <g fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 74h130l44 46h72l48-46h182"/>
+                <path d="M22 150h164m160 0h152"/>
+                <path d="M22 226h130l44-46h72l48 46h182"/>
+                <path d="M210 120v60m100-60v60"/>
+              </g>
+              <g fill="var(--yellow)" stroke="var(--yellow)">
+                <circle cx="22" cy="74" r="4"/><circle cx="22" cy="150" r="4"/><circle cx="22" cy="226" r="4"/>
+                <circle cx="498" cy="74" r="4"/><circle cx="498" cy="150" r="4"/><circle cx="498" cy="226" r="4"/>
+              </g>
+              <rect x="210" y="106" width="100" height="88" rx="4" fill="var(--green)" stroke="var(--yellow)" stroke-width="2"/>
+              <path d="M260 128v44m-22-22h44" fill="none" stroke="var(--yellow)" stroke-width="3"/>
+              <text x="22" y="48">CURIOSITY</text><text x="22" y="203">PRACTICE</text>
+              <text x="370" y="48">WHAT’S NEXT</text><text x="370" y="203">NEW IDEAS</text>
+            </svg>
+            <div class="circuit-caption"><span>INPUT: QUESTIONS</span><span>OUTPUT: POSSIBILITIES</span></div>
+          </div>
+        </div>
+        <div class="hero-bottom">
+          <span>STUDENT / ENGINEER-IN-TRAINING</span>
+          <span>BUILT ONE STEP AT A TIME</span>
+        </div>
+      </section>
+
+      <section class="screen paper-screen" id="screen-2" aria-labelledby="title-2" hidden>
+        <div class="screen-topline">
+          <span>PERSONAL CIRCUIT / FIELD NOTES</span>
+          <span>02 — 05</span>
+        </div>
+        <p class="eyebrow">CURRENT FOCUS</p>
+        <h2 id="title-2">What I do as a junior</h2>
+        <p class="section-intro">Research, software projects, and a lot of studying are the three habits helping me grow.</p>
+        <div class="three-grid activity-grid">
+          <article class="light-card">
+            <span class="card-number">01</span>
+            <h3>Research</h3>
+            <p>I look into questions I’m curious about and try to understand how things work before I jump into a solution.</p>
+            <span class="card-tag">ASK BETTER QUESTIONS</span>
+          </article>
+          <article class="light-card">
+            <span class="card-number">02</span>
+            <h3>Software projects</h3>
+            <p>I build small ideas into working projects. Building gives me a way to test an idea and see what needs to change.</p>
+            <span class="card-tag">BUILD AND TEST</span>
+          </article>
+          <article class="light-card">
+            <span class="card-number">03</span>
+            <h3>Studying</h3>
+            <p>I study consistently, and I’m always keeping up with classes. Explaining it out loud is a good test of whether I understand it myself.</p>
+            <span class="card-tag">PRACTICE AND EXPLAIN</span>
+          </article>
+        </div>
+        <p class="callout"><strong>What I want to carry forward:</strong> keep learning by building things and explaining how they work.</p>
+        <footer class="screen-footer"><span>PERSONAL CIRCUIT / A JUNIOR-YEAR SNAPSHOT</span><span>02 / 05</span></footer>
+      </section>
+
+      <section class="screen paper-screen" id="screen-3" aria-labelledby="title-3" hidden>
+        <div class="screen-topline">
+          <span>PERSONAL CIRCUIT / FIELD NOTES</span>
+          <span>03 — 05</span>
+        </div>
+        <p class="eyebrow">THE PEOPLE AROUND ME</p>
+        <h2 id="title-3">My friends and mentor</h2>
+        <p class="section-intro">Good people make hard things feel possible. Here are a few who bring different energy to my world.</p>
+        <div class="three-grid people-grid">
+          <article class="person-card">
+            <div class="photo-frame">
+              <img class="person-photo sophie-photo" src="images/sophie-cafe.jpg" alt="Sophie studying at a cafe">
+            </div>
+            <div class="person-copy">
+              <p class="person-role">FRIEND / STUDY PARTNER</p>
+              <h3>Sophie Chen</h3>
+              <p>Sophie is one of my friends who likes learning new things and talking through ideas with curiosity.</p>
+            </div>
+          </article>
+          <article class="person-card">
+            <div class="photo-frame">
+              <img class="person-photo gavin-photo" src="images/gavin-ice-rink.jpg" alt="Gavin at an outdoor ice rink">
+            </div>
+            <div class="person-copy">
+              <p class="person-role">FRIEND / PERSPECTIVE</p>
+              <h3>Gavin Wu</h3>
+              <p>Gavin is someone I can talk to about new ideas and how small details can change how something works.</p>
+            </div>
+          </article>
+          <article class="person-card">
+            <div class="photo-frame">
+              <img class="person-photo glarp-photo" src="images/michael-glarp.jpg" alt="Glarp, a blue character, representing Michael Cabannes">
+            </div>
+            <div class="person-copy">
+              <p class="person-role">MENTOR / CREATIVE SPARK</p>
+              <h3>Michael Cabannes</h3>
+              <p>Michael has a playful way of looking at problems. That reminds me to stay creative when I’m building something.</p>
+            </div>
+          </article>
+        </div>
+        <p class="small-note">Family is part of my support system, too. I’m keeping those details private here.</p>
+        <footer class="screen-footer"><span>PERSONAL CIRCUIT / THE PEOPLE WHO KEEP ME GOING</span><span>03 / 05</span></footer>
+      </section>
+
+      <section class="screen roadmap-screen" id="screen-4" aria-labelledby="title-4" hidden>
+        <div class="screen-topline">
+          <span>PERSONAL CIRCUIT / FIELD NOTES</span>
+          <span>04 — 05</span>
+        </div>
+        <p class="eyebrow">MY FUTURE OPTIONS</p>
+        <h2 id="title-4">My engineering roadmap</h2>
+        <p class="section-intro">I plan to study electrical engineering at UC Berkeley and get hands-on experience along the way.</p>
+        <div class="four-grid roadmap-grid">
+          <article class="roadmap-card">
+            <p class="card-tag">01 / BUILD AND SHARE</p>
+            <h3>Hackathons</h3>
+            <p>Join multiple hackathons to build with a team and turn fresh projects into a demo.</p>
+          </article>
+          <article class="roadmap-card">
+            <p class="card-tag">02 / GET EXPERIENCE</p>
+            <h3>Hardware<br>internships</h3>
+            <p>Look for internships at useful hardware companies to see how teams build and test devices.</p>
+          </article>
+          <article class="roadmap-card">
+            <p class="card-tag">03 / LEARN MORE</p>
+            <h3>UC Berkeley</h3>
+            <p>My goal is to study electrical engineering and learn how hardware systems work together.</p>
+          </article>
+          <article class="roadmap-card highlighted-card">
+            <p class="card-tag">04 / DREAM BIG</p>
+            <h3>NVIDIA</h3>
+            <p>My dream is to learn at NVIDIA. I’m interested in how hardware and software work together to build new technology.</p>
+          </article>
+        </div>
+        <p class="roadmap-note">First move: bring a software project to a hackathon and use what I learn to improve it.</p>
+        <footer class="screen-footer"><span>PERSONAL CIRCUIT / LONG-TERM POSSIBILITIES</span><span>04 / 05</span></footer>
+      </section>
+
+      <section class="screen paper-screen input-screen" id="screen-5" aria-labelledby="title-5" hidden>
+        <div class="screen-topline">
+          <span>PERSONAL CIRCUIT / FIELD NOTES</span>
+          <span>05 — 05</span>
+        </div>
+        <p class="eyebrow">A SMALL TOOL FOR THE NEXT STEP</p>
+        <h2 id="title-5">From input to output</h2>
+        <p class="section-intro">Personal Circuit lets visitors explore my life as a junior and see what I’m working toward.</p>
+        <form class="input-form" id="path-form">
+          <label>
+            <span class="form-label">01 / CHOOSE A GOAL</span>
+            <select id="goal">
+              <option value="hardware">Explore hardware and circuits</option>
+              <option value="software">Build a software project</option>
+              <option value="college">Prepare for college</option>
+            </select>
+          </label>
+          <label>
+            <span class="form-label">02 / REMEMBER THE CHOICE</span>
+            <select id="focus">
+              <option value="research">Research</option>
+              <option value="projects">Software projects</option>
+              <option value="study">Studying</option>
+            </select>
+          </label>
+          <button class="submit-button" type="submit">Show my next step <span aria-hidden="true">↗</span></button>
+        </form>
+        <div class="output-grid" aria-live="polite">
+          <article class="output-card">
+            <p class="form-label">03 / OUTPUT</p>
+            <h3 id="output-title">Your next step</h3>
+            <p id="output-text">Choose a goal above and get a small suggestion for moving forward.</p>
+          </article>
+          <article class="output-card output-quiet">
+            <p class="form-label">HOW IT WORKS</p>
+            <p>The choices are inputs. JavaScript checks them and updates this output with a recommendation.</p>
+          </article>
+        </div>
+        <p class="callout output-callout" id="focus-note">Choose a focus above to see a study tip, too.</p>
+        <footer class="screen-footer"><span>PERSONAL CIRCUIT / FROM INPUT TO OUTPUT</span><span>05 / 05</span></footer>
+      </section>
+    </main>
+
+    <!-- Navigation works with the buttons, keyboard, and screen readers. -->
+    <nav class="site-nav" aria-label="Screen navigation">
+      <button class="nav-arrow" id="previous-screen" type="button" aria-label="Previous screen">←</button>
+      <div class="nav-links">
+        <button type="button" class="nav-link is-current" data-screen="0" aria-current="page">Home</button>
+        <button type="button" class="nav-link" data-screen="1">About me</button>
+        <button type="button" class="nav-link" data-screen="2">People</button>
+        <button type="button" class="nav-link" data-screen="3">Roadmap</button>
+        <button type="button" class="nav-link" data-screen="4">Try it</button>
+      </div>
+      <button class="nav-arrow" id="next-screen" type="button" aria-label="Next screen">→</button>
+    </nav>
+  </div>
+</body>
+</html>
